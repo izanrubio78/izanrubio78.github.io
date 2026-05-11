@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Inter:wght@300;400;700;900&display=swap');
+
+:root {
+    --neon-yellow: #FFFF00;
+    --dark-bg: #0a0f1a;
+}
+
+body {
+    background-color: var(--dark-bg);
+    color: white;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.nokia-font {
+    font-family: 'Orbitron', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.05em;
+}
+
+.glass-card {
+    background: rgba(17, 24, 39, 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--neon-yellow);
+    color: #000;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-primary:hover {
+    background-color: #fff;
+    transform: scale(1.02);
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
+}
+
+.category-btn {
+    background: #111827;
+    border: 1px solid #1f2937;
+    transition: all 0.2s;
+    color: white;
+    border-radius: 0.75rem;
+}
+
+.category-btn.active {
+    background: var(--neon-yellow);
+    color: #000;
+    border-color: var(--neon-yellow);
+}
+
+.view-section {
+    display: none;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.view-section.active {
+    display: block;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.gender-option {
+    flex: 1;
+    padding: 1.25rem;
+    border: 1px solid #1f2937;
+    text-align: center;
+    font-size: 0.75rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.2s;
+    border-radius: 0.75rem;
+}
+
+.gender-option.active {
+    background: var(--neon-yellow);
+    color: #000;
+    border-color: var(--neon-yellow);
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
